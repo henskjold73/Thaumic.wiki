@@ -1,1 +1,1 @@
--
+https://app.termly.io/document/privacy-policy/35825472-5dac-4267-8146-24ad0c1fd7ad
